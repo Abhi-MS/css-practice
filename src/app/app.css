@@ -1,0 +1,35 @@
+h1{
+    text-align: center;
+    color: darkblue;
+    font-size: large;
+}
+.flex-container{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: lightgray;
+}
+.flex-item{
+    background-color: lightblue;
+    padding: 20px;
+    border: 1px solid blue;
+    flex: 1;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    background-color: lightgray;
+}
+.grid-item{
+    background-color: lightcoral;
+    padding: 20px;
+    border: 1px solid red;
+}
